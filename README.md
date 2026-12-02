@@ -1,1 +1,1 @@
-# Bundeslaender, ihre Hauptstädte und die Nachbarländer von Deutschland üben
+# Bundesländer, ihre Hauptstädte und die Nachbarländer von Deutschland üben
